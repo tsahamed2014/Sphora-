@@ -1,0 +1,6 @@
+{
+  "name": "Sphora",
+  "description": "Social networking Android app with feed, reels, stories, messaging, discovery, and admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

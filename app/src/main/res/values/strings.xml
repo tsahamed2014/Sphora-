@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Sphora</string>
+    <string name="app_tagline">Connect, create, and share in real time</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_out">Sign out</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_reels">Reels</string>
+    <string name="nav_notifications">Activity</string>
+    <string name="nav_profile">Profile</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>
